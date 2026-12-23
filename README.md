@@ -1,24 +1,27 @@
 <div align="center">
-  <h1>Hey, I'm Kyro.</h1>
-  <p><strong>Software Developer&nbsp; · &nbsp;Systems &amp; Automation&nbsp; · &nbsp;Interactive Experiences</strong></p>
-
-  <p>Mumbai, India&nbsp; · &nbsp;<a href="https://github.com/x64Dynamics">x64Dynamics</a>&nbsp; · &nbsp;<a href="https://github.com/Frosty-Studios">Frosty Studios</a></p>
+  <h1>KyroXova</h1>
+  <p><strong>I build the tools I wish existed.</strong></p>
+  <p>UI/UX &amp; system design&nbsp; · &nbsp;Software engineering&nbsp; · &nbsp;Minecraft development</p>
+  <p><a href="https://github.com/x64Dynamics">x64Dynamics</a>&nbsp; · &nbsp;<a href="https://github.com/Frosty-Studios">Frosty Studios</a>&nbsp; · &nbsp;Mumbai, India</p>
 </div>
 
-## A little about me
+## About me
 
-I'm a software developer who enjoys understanding how things work, from the interface a person interacts with all the way down to the systems that make it possible. I like building tools that solve real frustrations rather than creating more steps in an already complicated workflow.
+I'm Kyro. Minecraft was my first love in development, and it's still where I get to combine problem-solving, creativity, and my love for building things.
 
-A large part of my open-source work is in the Minecraft ecosystem. I work across different game versions and mod loaders, developing gameplay features, fixing compatibility issues, and improving how projects are built, tested and maintained. I also enjoy experimenting outside of games, particularly with Linux, automation, self-hosted infrastructure, and developer tooling.
+What I enjoy most, though, is taking an existing problem and designing something that makes life easier. If a tool feels unnecessarily complicated or falls short of what I need, I like figuring out how I could make it simpler to use, while giving it more useful functionality. That is what draws me to UI/UX, system design, data structures and algorithms, and software architecture.
 
-I'm interested in software that's fast, configurable, and reasonably easy to understand. I'd rather improve a working system gradually than rewrite it just for the sake of using something new. I care just as much about a clean interface and useful interactions as I do about the architecture underneath.
+I work through projects one stage at a time: understand the problem, design the system, implement it, refine the experience, and finish what I started. I'm not attached to a particular language or framework. If a project needs something I haven't learned yet, I'll learn it.
 
-### Areas I enjoy working in
+### What I can bring to a project
 
-- **Software & systems engineering:** modular architecture, performance, reliability, concurrency and local-first tools.
-- **Developer experience:** build automation, CI/CD, Git workflows, reusable tooling, and reducing repetitive work.
-- **Game development & modding:** gameplay systems, cross-version compatibility, and Fabric, Forge and NeoForge integrations.
-- **Interfaces & visual design:** responsive layouts, polished interactions, and making complex tools easier to use.
+- **UI/UX & interface engineering:** turn complex workflows into clear, responsive, interactive interfaces.
+- **System design & problem-solving:** break down a goal, choose appropriate data structures and algorithms, and design reusable, configurable components.
+- **End-to-end development:** take projects from an idea to implementation, testing, integration, and incremental improvements.
+- **Minecraft development:** build gameplay systems, cross-loader integrations, compatibility fixes and modding tools.
+- **Automation & infrastructure:** reduce repeated manual work with local tooling, Linux, containerized workflows, build systems and CI/CD.
+
+I care about keeping code and interfaces clean, understanding the tradeoffs, and making the project work in practice. The language is a tool, not the goal.
 
 ---
 
@@ -80,5 +83,5 @@ A client-side mod that combines puzzle solvers, in-world holographic hints, and 
 </div>
 
 <div align="center">
-  <sub>Always learning, experimenting, and improving the way I build things.</sub>
+  <sub>Build what you need. Learn what it takes. Keep it simple where you can.</sub>
 </div>
