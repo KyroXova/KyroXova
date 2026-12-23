@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/kyro-glass-banner.png" alt="KyroXova. I build the tools I wish existed. UI/UX, system design, software and Minecraft." width="100%" />
+  <img src="assets/kyro-glass-banner-v2.png" alt="KyroXova. I build the tools I wish existed. UI/UX, system design, software engineering and Minecraft." width="100%" />
 
   <p>
     <a href="https://github.com/x64Dynamics"><img src="assets/org-x64.png" height="35" alt="x64Dynamics" /></a>
