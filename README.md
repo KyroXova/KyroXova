@@ -1,8 +1,12 @@
 <div align="center">
-  <h1>KyroXova</h1>
-  <p><strong>I build the tools I wish existed.</strong></p>
-  <p>UI/UX &amp; system design&nbsp; · &nbsp;Software engineering&nbsp; · &nbsp;Minecraft development</p>
-  <p><a href="https://github.com/x64Dynamics">x64Dynamics</a>&nbsp; · &nbsp;<a href="https://github.com/Frosty-Studios">Frosty Studios</a>&nbsp; · &nbsp;<a href="https://github.com/sandbagged-fleets-inc">Sandbagged Fleets, Inc.</a>&nbsp; · &nbsp;Mumbai, India</p>
+  <img src="assets/kyro-glass-banner.png" alt="KyroXova. I build the tools I wish existed. UI/UX, system design, software and Minecraft." width="100%" />
+
+  <p>
+    <a href="https://github.com/x64Dynamics"><img src="assets/org-x64.png" height="35" alt="x64Dynamics" /></a>
+    <a href="https://github.com/Frosty-Studios"><img src="assets/org-frosty.png" height="35" alt="Frosty Studios" /></a>
+    <a href="https://github.com/sandbagged-fleets-inc"><img src="assets/org-sandbagged.png" height="35" alt="Sandbagged Fleets, Inc." /></a>
+  </p>
+  <p>Mumbai, India</p>
 </div>
 
 ## About me
