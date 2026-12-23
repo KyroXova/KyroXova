@@ -6,6 +6,7 @@
     <a href="https://github.com/Frosty-Studios"><img src="assets/org-frosty.png" height="35" alt="Frosty Studios" /></a>
     <a href="https://github.com/sandbagged-fleets-inc"><img src="assets/org-sandbagged.png" height="35" alt="Sandbagged Fleets, Inc." /></a>
   </p>
+  <p><a href="https://kyroxova.github.io/"><img src="assets/portfolio.png" height="38" alt="Explore my interactive portfolio" /></a></p>
   <p>Mumbai, India</p>
 </div>
 
